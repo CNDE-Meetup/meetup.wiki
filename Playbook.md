@@ -1,5 +1,5 @@
 # 关于本Playbook
-该Playbook旨在通过清晰规则使得在有限时间内使所有参与者获得的收获最大化。
+该Playbook旨在通过清晰规则使得在有限时间内使所有参与者的收益最大。
 该Playbook会不断迭代，欢迎大家通过Issues提意见。
 
 # 关于Meetup
